@@ -1,0 +1,21 @@
+multimodal-integrity-engine/
+├── backend/                   # Python API (Flask/FastAPI)
+│   ├── app.py                 # Main server file
+│   ├── agents.py              # LangChain/Agent logic
+│   ├── models.py              # RoBERTa and CLIP inference code
+│   ├── explainability.py      # LIME/SHAP logic
+│   └── requirements.txt       # Python dependencies
+├── extension/                 # Chrome Extension (React/Vite)
+│   ├── public/
+│   │   └── manifest.json      # Extension configuration
+│   ├── src/
+│   │   ├── content.js         # Injects UI into Twitter/News sites
+│   │   └── popup.jsx          # The extension popup UI
+│   └── package.json
+├── data/                      # Data assets
+│   └── synthetic_news.csv     # Your LLM-generated training data
+├── notebooks/                 # Jupyter Notebooks for experiments
+│   ├── 01_data_generation.ipynb
+│   └── 02_model_finetuning.ipynb
+├── .gitignore
+└── README.md                  # THE MOST IMPORTANT FILE
